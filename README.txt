@@ -22,3 +22,4 @@ CUSTOMIZE
 
 OPTIONAL MUSIC
 Place your MP3 in assets/music/ and name it your-music.mp3, or update the audio source path in index.html. Visitors press Play to start it.
+\n\nADDED LAB TASKS\n- Lab Task 3: StudentGradeMan (assets/documents/LabTask3-StudentGradeMan.pdf)\n- Lab Task 4: Recursive Number Sum (assets/documents/LabTask4-Recursion.pdf)\n\nThe original Lab Task 1 and Lab Task 2 files and portfolio design have been retained.\n
